@@ -19,7 +19,6 @@
         "lagon",
         "libsql",
         "mydramalist",
-        "officialpiyush",
         "pixelarticons",
         "Piyush",
         "planetscale",
@@ -29,7 +28,8 @@
         "turso",
         "twemoji",
         "unocss",
-        "unplugin"
+        "unplugin",
+        "whopiyush"
     ],
     "ignoreWords": [],
     "import": []
