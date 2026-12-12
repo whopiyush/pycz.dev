@@ -28,7 +28,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^26.0.0",
     "@unocss/astro": "^66.13.1",
     "@unocss/reset": "^66.13.1",
     "drizzle-kit": "^0.31.11",
