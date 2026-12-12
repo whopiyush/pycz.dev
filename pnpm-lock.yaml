@@ -196,10 +196,10 @@ importers:
         version: 0.18.0
       '@trpc/client':
         specifier: ^11.36.5
-        version: 11.36.5(@trpc/server@11.36.5(@types/ws@8.18.2)(typescript@7.0.2))(typescript@7.0.2)
+        version: 11.36.13(@trpc/server@11.36.13(@types/ws@8.18.2)(typescript@7.0.2))(typescript@7.0.2)
       '@trpc/server':
         specifier: ^11.36.5
-        version: 11.36.5(@types/ws@8.18.2)(typescript@7.0.2)
+        version: 11.36.13(@types/ws@8.18.2)(typescript@7.0.2)
       astro:
         specifier: ^7.4.14
         version: 7.4.14(@types/node@22.20.7)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
@@ -1564,14 +1564,14 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@trpc/client@11.36.5':
-    resolution: {integrity: sha512-DETjl/z3C5qHIwKVmU12nb1CpCw0fRVGfGLK+fLymJBFDY407rowv7YC2jnOW8hUYuguSbVOrYaH8KiD7i5yPw==}
+  '@trpc/client@11.36.13':
+    resolution: {integrity: sha512-N9vLUSPEw4Cl5SOZmqheUsdvOXBs7fpVPUk+C8XoinvNjTZenXn3NfOXcHTOTsbboy9fUxK1iwsJlgvwr9FpPg==}
     peerDependencies:
-      '@trpc/server': 11.36.5
+      '@trpc/server': 11.36.13
       typescript: '>=5.7.2'
 
-  '@trpc/server@11.36.5':
-    resolution: {integrity: sha512-QLIbkZHFP6MWk3WqAYw3KxAvd5MkxJMyq2TlZ959UpiPM+gl5VJwnn0aYO99yIXbWYF1uep3//HCqqWZXKcdfw==}
+  '@trpc/server@11.36.13':
+    resolution: {integrity: sha512-k+ba2ocDm4PKw7n1/1svv6CtllY+JFdaHx/RCdj3HyGVhmX6Is10SNmX/prgliKRpONACB3sXcN6tpfjLWByFg==}
     peerDependencies:
       '@types/aws-lambda': '*'
       '@types/express': '*'
@@ -4275,12 +4275,12 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@trpc/client@11.36.5(@trpc/server@11.36.5(@types/ws@8.18.2)(typescript@7.0.2))(typescript@7.0.2)':
+  '@trpc/client@11.36.13(@trpc/server@11.36.13(@types/ws@8.18.2)(typescript@7.0.2))(typescript@7.0.2)':
     dependencies:
-      '@trpc/server': 11.36.5(@types/ws@8.18.2)(typescript@7.0.2)
+      '@trpc/server': 11.36.13(@types/ws@8.18.2)(typescript@7.0.2)
       typescript: 7.0.2
 
-  '@trpc/server@11.36.5(@types/ws@8.18.2)(typescript@7.0.2)':
+  '@trpc/server@11.36.13(@types/ws@8.18.2)(typescript@7.0.2)':
     dependencies:
       typescript: 7.0.2
     optionalDependencies:
